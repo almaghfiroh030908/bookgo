@@ -1,0 +1,175 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#fff;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+align-items:center;
+padding:25px 70px;
+box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:700;
+font-size:22px;
+color:#7b4a22;
+}
+
+.logo img{
+width:80px;
+}
+
+nav{
+margin-left:auto;
+margin-right:40px;
+}
+
+nav a{
+margin:0 20px;
+color:#7b4a22;
+text-decoration:none;
+}
+
+.active{
+border-bottom:2px solid #7b4a22;
+padding-bottom:4px;
+}
+
+.profile{
+font-size:24px;
+color:#7b4a22;
+}
+
+/* SEARCH */
+
+.search{
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+.search-box{
+width:60%;
+position:relative;
+}
+
+.search-box input{
+width:100%;
+padding:14px 20px 14px 45px;
+border-radius:30px;
+border:2px solid #7b4a22;
+}
+
+.search-box i{
+position:absolute;
+left:15px;
+top:50%;
+transform:translateY(-50%);
+color:#7b4a22;
+}
+
+/* SUMMARY */
+
+.summary{
+background:#8b5e3c;
+margin:0 70px;
+padding:30px;
+border-radius:10px;
+color:white;
+}
+
+.cards{
+display:flex;
+justify-content:space-around;
+margin-top:20px;
+}
+
+.card{
+background:white;
+color:#333;
+padding:20px 40px;
+border-radius:8px;
+text-align:center;
+}
+
+.green{color:green;}
+.blue{color:steelblue;}
+
+/* BOOK */
+
+.title{
+margin:40px 70px 20px;
+color:#7b4a22;
+}
+
+.books {
+    display: flex;
+    gap: 25px;
+    padding-left: 40px;   /* ← INI YANG GESER KE KANAN */
+    padding-right: 40px;
+    margin-bottom: 40px;
+}
+
+.book{
+    min-width:180px;
+    background:#fff;
+    border-radius:16px;
+    padding:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+    transition:.3s ease;
+    cursor:pointer;
+}
+
+.book:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.book img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.book h4{
+    margin:8px 0 2px;
+    font-size:14px;
+    line-height:1.3;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+    min-height:36px;
+    color:#603a20;
+}
+
+.book small{
+    color:#8b6f47;
+    font-size:12px;
+    display:block;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+
+.book small{
+    color:#777;
+}
+
+.rating{
+    color:#f7b500;
+    margin-top:4px;
+}
